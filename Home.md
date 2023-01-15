@@ -1,0 +1,2 @@
+Welcome to the Grannies-Stil wiki!
+I want to brew up a Linux that reflects my view on the world that will bless others of like mind. I am not able to achieve universal acceptance for my view-point but if you disagree understand that I wish you well as a fellow human being. Please think of this as we know who is right, even though we know it can't be both of us? Take what you can and leave the rest.
