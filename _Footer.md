@@ -1,0 +1,1 @@
+Please love people as much as people in the UK love their pets
